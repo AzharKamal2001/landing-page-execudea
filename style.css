@@ -1,0 +1,575 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 100vw;
+    height:100vh;
+    background-color: #fefaf3;
+    overflow-x: hidden;
+    font-family: Figtree, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/* ---------------------- FIXED HEADER ---------------------- */
+
+#section1 {
+  background-color: black;
+  height: 100vh;
+}
+
+header {
+  position: fixed;
+  top: 1;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+  background-color:#fefaf3;
+}
+
+
+.header {
+  padding: 30px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 17px;
+  text-align: center;
+}
+
+.header ul {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.header ul li {
+  list-style-type: none;
+}
+
+.header a {
+  text-decoration: none;
+  color: black;
+}
+
+.header a:hover {
+  color: #4db8b3;
+}
+
+.header button {
+  padding: 15px;
+  background-color: #4db8b3;
+  border-radius: 5px;
+  border: none;
+  color: white;
+  font-weight: bold;
+}
+
+.header button:hover {
+  background-color: #fdb1ac;
+}
+
+/* ------------------------------ */
+/* HAMBURGER ICON */
+/* ------------------------------ */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color:gray;
+}
+
+/* Mobile menu styles */
+.nav-links {
+  transition: 0.3s ease-in-out;
+  text-align: left;
+}
+
+/* mobile view responsiveness*/
+@media (max-width: 768px) {
+ .header{
+    text-align: left;
+    padding:40px;
+    background-color:white ;
+ }
+    
+  .header ul {
+    display:none;
+    
+    
+  }
+  .header ul{
+    align-items: left;
+   
+  }
+
+  .hamburger {
+    display: block;
+    color:gray;
+    justify-content: left;
+    
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 90px;
+    right: 0;
+    width: 100%;
+    background-color:white;
+    display: none;
+    flex-direction: column;
+    text-align:left;
+    padding: 40px 0px;
+    gap: 15px;
+    color:black;
+   
+
+  }
+
+  .nav-links.active {
+    display: flex;
+    
+  }
+
+  .nav-links a {
+    color:black;
+    font-size: 18px;
+    
+  }
+
+  .nav-links button {
+    width: 80%;
+    margin: 0 auto;
+  }
+}
+
+
+/* ---------------------- background floating circle images---------------------- */
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    background: #4db8b3;
+    opacity: 0.12;
+    z-index: -1;
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Circle Sizes + Positions (matching your reference image) */
+.circle1 {
+    width: 100px;
+    height: 100px;
+    top: 180px;
+    left: 120px;
+}
+
+.circle2 {
+    width: 150px;
+    height: 150px;
+    top: 350px;
+    right: 180px;
+}
+
+.circle3 {
+    width: 75px;
+    height: 75px;
+    top: 350px;
+    right: 290px;
+}
+
+/* Floating Animation */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-25px); }
+    100% { transform: translateY(0px); }
+}
+
+/* ---------------------- Hero Section ---------------------- */
+.section1 {
+    padding-top: 120px;
+}
+
+.hero-section {
+    padding: 30px 60px 100px 50px;
+    margin-top: 40px;
+}
+
+.updates-button {
+    display: flex;
+    justify-content: space-between;
+    font-size: larger;
+}
+
+.updates-button button {
+    background-color: #4db8b3;
+    border: none;
+    padding: 2px 10px;
+    border-radius: 40px;
+    color: white;
+}
+
+.updates-button .left-container {
+    background-color: #fdf1db;
+    border-radius: 10px;
+    padding:10px;
+
+}
+
+.hero-section .right-container ul {
+    border-radius: 10px;
+    display:flex;
+    gap:20px;
+
+}
+
+.right-container li{
+    list-style-type:none;
+}
+
+.right-container a{
+    text-decoration: none;
+    color:black;
+}
+
+.right-container a:hover{
+    color:#4db8b3;
+}
+.hero-heading1 {
+    font-size: 40px;
+    font-weight: bolder;
+    margin-top: 40px;
+}
+
+#works {
+    text-decoration: underline 15px #fdb1ac;
+}
+
+#hero-paragraph1 {
+    margin-top: 30px;
+    font-size: 20px;
+    color: rgb(92, 89, 89);
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    margin-top: 60px;
+}
+
+#button1, #button2 {
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+#button1 {
+    background-color: #4db8b3;
+    border: none;
+    color: white;
+}
+
+#button2 {
+    background-color: transparent;
+    border: 1px solid #4db8b3;
+    color: #4db8b3;
+}
+
+#button1:hover, #button2:hover {
+    box-shadow: 2px 2px 10px black;
+}
+
+#button2:hover {
+    background-color: #4db8b3;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .right-container{
+        display: none;
+    }
+
+
+}
+
+/* ///////////////////////////////////section2/////////////////// */
+.section2{
+    
+    background-color: white;
+    
+    height:90vh;
+    padding:120px 55px 0px 40px;
+    font-family: Figtree, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+.section2-heading1{
+    text-align: center;
+}
+
+.section2-paragraph1{
+    text-align: center;
+    font-size: 20px;
+    color: rgb(92, 89, 89);
+}
+
+.cards{
+    display:flex;
+    justify-content:space-evenly;
+    flex-wrap: wrap;
+    
+    gap:20px;
+    margin-top:30px;
+}
+
+.card1{
+    border:solid black;
+    width:400px;
+    border-radius: 10px;
+    padding:30px;
+    background-color:#fafdfd;
+
+    border-width: 1px;
+    border-color: #eff3f3;
+}
+
+.card1:hover{
+    box-shadow: 2px 2px 20px #e1eaea;
+}
+.card2:hover{
+    box-shadow: 2px 2px 20px #e1eaea;
+}
+.card3:hover{
+    box-shadow: 2px 2px 20px #e1eaea;
+}
+.card4:hover{
+    box-shadow: 2px 2px 20px #e1eaea;
+}
+.card5:hover{
+    box-shadow: 2px 2px 20px #e1eaea;
+}
+.card6:hover{
+    box-shadow: 2px 2px 20px #e1eaea;
+}
+
+.card1 .image-container{
+    background-image:linear-gradient(to bottom,#b14ee1,#d42d87);
+    padding:20px;
+    border-radius: 10px;
+    color:white;
+    font-size: 30px;
+}
+.card1 #card1-heading{
+    margin-top:40px;
+}
+.card1 #card1-paragraph{
+    margin-top: 20px;
+}
+
+.card2{
+    border:solid black;
+    width:400px;
+    border-radius: 10px;
+    padding:30px; 
+     border-width: 1px;
+    border-color: #eff3f3;
+    background-color:#fafdfd;
+}
+.card2 .image-container{
+    background-image:linear-gradient(to bottom,#3683f0,#148cc1);
+    padding:20px;
+    border-radius: 10px;
+    color:white;
+    font-size: 30px;
+}
+
+.card2 #card2-heading{
+    margin-top:40px;
+}
+.card2 #card2-paragraph{
+    margin-top: 20px;
+}
+.card3{
+    border:solid black;
+    width:400px;
+    border-radius: 10px;
+    padding:30px;
+     border-width: 1px;
+    border-color: #eff3f3;
+    background-color:#fafdfd;
+}
+.card3 .image-container{
+    background-image:linear-gradient(to bottom,#1ebe5f,#099d67);
+    padding:20px;
+    border-radius: 10px;
+    color:white;
+    font-size: 30px;
+}
+.card3 #card3-heading{
+    margin-top:40px;
+}
+.card3 #card3-paragraph{
+    margin-top: 20px;
+}
+.card4{
+    border:solid black;
+    width:400px;
+    border-radius: 10px;
+    padding:30px;
+     border-width: 1px;
+    border-color: #eff3f3;
+    background-color:#fafdfd;
+}
+.card4 .image-container{
+    background-image:linear-gradient(to bottom,#f46419,#e13623);
+    padding:20px;
+    border-radius: 10px;
+    color:white;
+    font-size: 30px;
+}
+.card4 #card4-heading{
+    margin-top:40px;
+}
+.card4 #card4-paragraph{
+    margin-top: 20px;
+}
+.card5{
+    border:solid black;
+    width:400px;
+    border-radius: 10px;
+    padding:30px;
+    outline:none;
+     border-width: 1px;
+    border-color: #eff3f3;
+    background-color:#fafdfd;
+}
+.card5 .image-container{
+    background-image:linear-gradient(to bottom,#6a5ff0,#8c3beb);
+    padding:20px;
+    border-radius: 10px;
+    color:white;
+    font-size: 30px;
+     border-width: 1px;
+    border-color: #eff3f3;
+}
+.card5 #card5-heading{
+    margin-top:40px;
+}
+.card5 #card5-paragraph{
+    margin-top: 20px;
+}
+.card6{
+    border:solid black;
+    width:400px;
+    border-radius: 10px;
+    padding:30px;
+     border-width: 1px;
+    border-color: #eff3f3;
+    background-color:#fafdfd;
+}
+.card6 .image-container{
+    background-image:linear-gradient(to bottom,#f46718,#e13323);
+    padding:20px;
+    border-radius: 10px;
+    color:white;
+    font-size: 30px;
+}
+.card6 #card6-heading{
+    margin-top:40px;
+}
+.card6 #card6-paragraph{
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .section2{
+        height:2150px;
+    }
+}
+/* Floating Animation */
+@keyframes floatUpDown {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
+
+/* Apply animation to all cards */
+.cards > div {
+    animation: floatUpDown 3.5s ease-in-out infinite;
+}
+
+/* Slightly slow bounce on hover (optional) */
+.cards > div:hover {
+    animation-play-state: paused; /* Stop animation when user hovers */
+    transform: translateY(-10px);
+    transition: 0.3s ease-in-out;
+}
+
+
+.footer {
+   background-color:#f3f4f6 ;
+  
+   display:flex;
+   gap:90px;
+   justify-content: center;
+   padding:50px;
+   text-align: justify;
+   font-family: Figtree, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+}
+
+.footer-image{
+    /* background-image: url('navbar-logo.png'); */
+}
+
+.footer p{
+    color:#857f86;
+}
+.footer li{
+    list-style-type: none;
+    /* color:#857f86; */
+    
+}
+
+.footer a{
+    text-decoration: none;
+    color:#857f86;
+}
+
+.footer a:hover{
+    color:#4db8b3;
+}
+
+.footer-container1{
+    text-align: justify;
+}
+
+.copyrights{
+    text-align: center;
+    align-items: center;
+    padding:20px;
+    background-color:#f3f4f6  ;
+     color:#857f86;
+}
+
+#social-icons{
+    font-size: 30px;
+}
+
+.copyrights hr{
+    width:1450px;
+    text-align: center;
+    
+margin: auto;
+}
+@media (max-width:786px){
+.footer{
+    display:flex;
+    flex-direction: column;
+    gap:25px;
+}
+
+.footer #social-icons{
+    text-align: center;
+}
+.copyrights hr{
+    margin: 0 auto;
+    width:350px;
+}
+}
